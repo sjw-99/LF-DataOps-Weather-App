@@ -5,43 +5,45 @@
   },
   "weather": [
     {
-      "id": 804,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04n"
+      "id": 500,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 11.78,
-    "feels_like": 11.29,
-    "temp_min": 11.21,
-    "temp_max": 12.09,
-    "pressure": 1018,
-    "humidity": 87,
-    "sea_level": 1018,
-    "grnd_level": 1006
+    "temp": 12.42,
+    "feels_like": 12.09,
+    "temp_min": 11.38,
+    "temp_max": 12.65,
+    "pressure": 1015,
+    "humidity": 91,
+    "sea_level": 1015,
+    "grnd_level": 1004
   },
   "visibility": 10000,
   "wind": {
-    "speed": 9.77,
-    "deg": 210,
-    "gust": 13.89
+    "speed": 7.72,
+    "deg": 210
+  },
+  "rain": {
+    "1h": 0.12
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1796059909,
+  "dt": 1796111840,
   "sys": {
     "type": 2,
     "id": 266740,
     "country": "GB",
-    "sunrise": 1796024953,
-    "sunset": 1796054558
+    "sunrise": 1796111438,
+    "sunset": 1796140917
   },
   "timezone": 0,
   "id": 2636389,
   "name": "Swindon",
   "cod": 200,
-  "_last_updated_utc": "2026-11-30T17:31:49.405Z"
+  "_last_updated_utc": "2026-12-01T07:57:20.920Z"
 }
