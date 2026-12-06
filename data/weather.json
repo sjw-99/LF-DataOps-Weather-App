@@ -8,29 +8,29 @@
       "id": 701,
       "main": "Mist",
       "description": "mist",
-      "icon": "50n"
+      "icon": "50d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 9.58,
-    "feels_like": 9.58,
-    "temp_min": 7.49,
-    "temp_max": 9.87,
-    "pressure": 1038,
-    "humidity": 88,
-    "sea_level": 1038,
-    "grnd_level": 1027
+    "temp": 9.17,
+    "feels_like": 8.66,
+    "temp_min": 8.04,
+    "temp_max": 9.31,
+    "pressure": 1040,
+    "humidity": 92,
+    "sea_level": 1040,
+    "grnd_level": 1029
   },
-  "visibility": 8000,
+  "visibility": 3600,
   "wind": {
-    "speed": 0,
-    "deg": 0
+    "speed": 1.54,
+    "deg": 100
   },
   "clouds": {
     "all": 100
   },
-  "dt": 1796519876,
+  "dt": 1796549484,
   "sys": {
     "type": 2,
     "id": 266740,
@@ -42,5 +42,5 @@
   "id": 2636389,
   "name": "Swindon",
   "cod": 200,
-  "_last_updated_utc": "2026-12-06T01:17:56.241Z"
+  "_last_updated_utc": "2026-12-06T09:32:27.944Z"
 }
