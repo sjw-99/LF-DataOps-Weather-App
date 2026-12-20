@@ -5,32 +5,32 @@
   },
   "weather": [
     {
-      "id": 801,
+      "id": 804,
       "main": "Clouds",
-      "description": "few clouds",
-      "icon": "02n"
+      "description": "overcast clouds",
+      "icon": "04d"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 5.01,
-    "feels_like": 3.32,
-    "temp_min": 3.79,
-    "temp_max": 5.43,
-    "pressure": 990,
-    "humidity": 90,
-    "sea_level": 990,
-    "grnd_level": 979
+    "temp": 8.76,
+    "feels_like": 6.42,
+    "temp_min": 7.49,
+    "temp_max": 9.31,
+    "pressure": 998,
+    "humidity": 81,
+    "sea_level": 998,
+    "grnd_level": 987
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.06,
-    "deg": 330
+    "speed": 4.12,
+    "deg": 310
   },
   "clouds": {
-    "all": 20
+    "all": 100
   },
-  "dt": 1797750805,
+  "dt": 1797774701,
   "sys": {
     "type": 2,
     "id": 266740,
@@ -42,5 +42,5 @@
   "id": 2636389,
   "name": "Swindon",
   "cod": 200,
-  "_last_updated_utc": "2026-12-20T07:13:25.829Z"
+  "_last_updated_utc": "2026-12-20T13:51:41.348Z"
 }
